@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Build outputs & distribution artifacts
+.build/
+.swiftpm/
+dist/
+*.app
+*.dmg
+
+# Local release scripts
+export_release.sh
+
+# Editor & environment files
+*.swp
+*~
+.env
